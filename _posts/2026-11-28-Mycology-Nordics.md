@@ -6,4 +6,3 @@ tags: conferences, events
 ---
 
 We went to Mycology Nordics conference in Oslo
-
