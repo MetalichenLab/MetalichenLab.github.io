@@ -1,6 +1,6 @@
 ---
 title: Website is live
-image: images/blogposts/deep_door.jpg
+image: images/blogposts/2025_deep_door.jpg
 author: Gulnara Tagirdzhanova
 tags: group
 ---
